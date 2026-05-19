@@ -1,0 +1,17 @@
+{
+  "fast_mode": true,
+  "best_params": {
+    "clf__colsample_bytree": 0.8,
+    "clf__learning_rate": 0.05,
+    "clf__max_depth": 2,
+    "clf__n_estimators": 200,
+    "clf__reg_lambda": 3.0,
+    "clf__subsample": 0.8,
+    "select__k": 100
+  },
+  "best_cv_auc": 0.8591666666666666,
+  "oof_train_auc": 0.863768115942029,
+  "threshold": 0.21899351477622986,
+  "train_n": 83,
+  "test_n": 21
+}

@@ -1,0 +1,27 @@
+# Ignore raw dataset files
+/data/
+
+# Python cache and artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# VS Code settings
+.vscode/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Large outputs not suitable for GitHub
+outputs/X_matrix.parquet
+outputs/X_matrix_merged.parquet

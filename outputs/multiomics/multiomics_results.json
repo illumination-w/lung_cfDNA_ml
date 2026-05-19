@@ -1,0 +1,29 @@
+{
+  "single_modality": {
+    "protein": {
+      "auc": 0.9127660944600836,
+      "auprc": 0.9481208498382196
+    },
+    "mutation": {
+      "auc": 0.7710874684918401,
+      "auprc": 0.8583113978014595
+    },
+    "clinical": {
+      "auc": 0.5045238358079889,
+      "auprc": 0.6154129441032213
+    }
+  },
+  "early_fusion": {
+    "auc": 0.9605895015731081,
+    "auprc": 0.9750862298816232
+  },
+  "late_fusion": {
+    "auc": 0.96347813287704,
+    "auprc": 0.9757857690564374
+  },
+  "improvement_over_best_single_auc": 0.05071203841695637,
+  "n_samples": 960,
+  "n_cancer": 594,
+  "n_control": 366,
+  "simulate": false
+}
